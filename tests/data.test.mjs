@@ -17,7 +17,7 @@ test('cars.json: 110 RBR cars plus 3 hidden no-RBR-version entries, unique ids, 
 });
 
 test('stage.json has what the page and the checks need', () => {
-  assert.equal(stage.length_km, 12.5);
+  assert.equal(stage.length_km, 12.68);
   assert.ok(stage.min_finish_ms < stage.max_finish_ms);
   assert.equal(stage.display_time_zone, 'America/Chicago');
 });

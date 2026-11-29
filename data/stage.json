@@ -7,7 +7,7 @@
     { "year": "2026", "label": "LSPR 2026", "stages": "SS12 / SS14 / SS16" }
   ],
   "location": "Baraga County, Michigan",
-  "length_km": 12.5,
+  "length_km": 12.68,
   "surface": "Gravel",
   "rbr_map_id": 6001,
   "min_finish_ms": 300000,
