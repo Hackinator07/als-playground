@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "rtjrqcka",
+  "stage": "als-playground",
+  "driver": "Maxime St-Denis",
+  "car_id": "citroen-ds3-r1",
+  "car_name": "Citroen DS3 R1",
+  "cp1_ms": 155360,
+  "cp2_ms": 353730,
+  "finish_ms": 455900,
+  "entered": {
+    "cp1": "2:35.36",
+    "cp2": "5:53.73",
+    "finish": "7:35.90"
+  },
+  "uploaded_at": "2026-12-11T02:35:45.391Z",
+  "screenshot": "screenshots/2026/rtjrqcka.webp",
+  "status": "published"
+}
